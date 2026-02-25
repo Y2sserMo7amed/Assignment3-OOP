@@ -1,0 +1,14 @@
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\bin\Debug\net8.0\Assignment3 OOP.exe
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\bin\Debug\net8.0\Assignment3 OOP.deps.json
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\bin\Debug\net8.0\Assignment3 OOP.runtimeconfig.json
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\bin\Debug\net8.0\Assignment3 OOP.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\bin\Debug\net8.0\Assignment3 OOP.pdb
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.AssemblyInfoInputs.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.AssemblyInfo.cs
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.csproj.CoreCompileInputs.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\refint\Assignment3 OOP.dll
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.pdb
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\Assignment3 OOP.genruntimeconfig.cache
+C:\Users\yasse\OneDrive\Desktop\Route .NET\C# Assignment\Assignment3 OOP\Assignment3 OOP\obj\Debug\net8.0\ref\Assignment3 OOP.dll
